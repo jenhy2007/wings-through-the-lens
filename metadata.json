@@ -1,0 +1,6 @@
+{
+  "name": "Wings Through the Lens",
+  "description": "An interactive bird photography showcase and field guide featuring wildlife photography by John Mok paired with field notes and birding insights by Jen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
